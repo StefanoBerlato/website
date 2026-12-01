@@ -11,6 +11,12 @@ const thesesSectionData = {
   },
   theses: [
     {
+      authors: 'David Ioan Hangu',
+      title: 'Designing and Developing a Blockchain Course for the European Cybercrime Training and Education Group',
+      venue: 'Bachelor in Computer, Communications and Electronic Engineering at the University of Trento (2026)',
+      links: [],
+    },
+    {
       authors: 'Matteo Sant\'Ana Casarotto',
       title: 'Re-engineering CryptoAC in Rust: Cryptographic Access Control for E2E Encryption in Cloud Native Applications',
       venue: 'Bachelor in Computer Science at the University of Trento (2026)',
