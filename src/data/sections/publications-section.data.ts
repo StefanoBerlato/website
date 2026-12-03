@@ -12,6 +12,13 @@ const publicationsSectionData = {
   },
   publications: [
     {
+      authors: 'Amir Sharif, Zahra Ebadi Ansaroudi, Stefano Berlato, Giada Sciarretta, Roberto Carbone, Silvio Ranise',
+      title: 'Cryptographic Token Chaining for Multi-Domain Cloud Workload Authentication and Provenance',
+      venue: 'in 42nd ACM/SIGAPP Symposium On Applied Computing (SAC 2027), Computer Security technical track',
+      links: [pdf({ url: 'publications/SECSAC2027.pdf' })],
+      selected: true,
+    },
+    {
       authors: 'Stefano Berlato, Livia Marini, Giovanni Corti, Silvio Ranise',
       title: 'The Odyssey of European Digital Sovereignty and a Knowledge Base to Orient Newcomers',
       venue: 'in 3rd International Conference on Digital Sovereignty (ICDS 2026)',
